@@ -78,31 +78,31 @@ export const VALUES: { icon: LucideIcon; label: string }[] = [
 
 export const FACILITIES = [
   {
-    src: '/src/img/Bodega.jpg',
+    src: '/img/Bodega.jpg',
     alt: 'Control de inventario en bodega',
     title: 'Bodega',
     text: 'Almacenamiento ordenado y control de inventario para que cada producto esté listo a tiempo.',
   },
   {
-    src: '/src/img/Distribucion.jpg',
+    src: '/img/Distribucion.jpg',
     alt: 'Carga de mercadería para distribución',
     title: 'Distribución',
     text: 'Cargamos y despachamos la mercadería de nuestros socios a todo el país.',
   },
   {
-    src: '/src/img/atencion.jpg',
+    src: '/img/atencion.jpg',
     alt: 'Atención a clientes',
     title: 'Atención al cliente',
     text: 'Acompañamos a cada cliente con un servicio cercano y personalizado.',
   },
   {
-    src: '/src/img/distribucion2.jpg',
+    src: '/img/distribucion2.jpg',
     alt: 'Equipo en el centro de distribución',
     title: 'Centro de distribución',
     text: 'Un equipo comprometido que mueve cada marca con cuidado y eficiencia.',
   },
   {
-    src: '/src/img/equipo administrativo.jpg',
+    src: '/img/equipo administrativo.jpg',
     alt: 'Equipo administrativo',
     title: 'Equipo administrativo',
     text: 'Planificación, mercadeo y estrategia para hacer crecer cada marca.',
@@ -172,8 +172,8 @@ export const CATEGORIES: { name: string; brands: Logo[] }[] = [
       logo('Nazca Cosméticos', 'nazca'),
       logo('Nevada Kids', 'nevada-kids'),
       logo('XtraCare', 'xtracare'),
-      logo ('kieró', 'src/img/kieroLogo.avif'),
-      logo('EQQUALBERRY', 'src/img/Marcas/eqqual.jpg'),
+      logo ('kieró', '/img/kieroLogo.avif'),
+      logo('EQQUALBERRY', '/img/Marcas/eqqual.jpg'),
     ],
   },
   {
@@ -204,56 +204,56 @@ export const BRANDS: Brand[] = [
   {
     id: 'kara-beauty',
     name: 'Kara Beauty',
-    logo: 'src/img/Logos/KARA BEAUTY.svg',
+    logo: '/img/Logos/KARA BEAUTY.svg',
     category: 'Maquillaje',
     description:
       'En Kara Beauty no nos gusta lo aburrido. Nos centramos en pigmentos, fórmulas que cuidan tu piel y maquillaje que te permite expresar cada versión de ti.',
     highlight:
       '100% vegano, sin crueldad animal y siempre asequible: porque la buena onda no debería costar una fortuna.',
-    images: ['src/img/Marcas/Kara.png', 'src/img/Marcas/Kara2.png', 'src/img/Marcas/Kara3.png',],
-    events: ['src/img/Nayeli Episodio_11.png', 'src/img/Monique Episodio_04.png', 'src/img/Melany Episodio_02.png', 'src/img/Kristy Episodio_07.png', 'src/img/Reidy Episodio_10.png'],
+    images: ['/img/Marcas/Kara.png', '/img/Marcas/Kara2.png', '/img/Marcas/Kara3.png',],
+    events: ['/img/Nayeli Episodio_11.png', '/img/Monique Episodio_04.png', '/img/Melany Episodio_02.png', '/img/Kristy Episodio_07.png', '/img/Reidy Episodio_10.png'],
     tint: '#f6e7ea',
   },
   {
     id: 'tree-hut',
     name: 'Tree Hut',
-    logo: 'src/img/Logos/TREE HUT.svg',
+    logo: '/img/Logos/TREE HUT.svg',
     category: 'Cuidado de la piel',
     description:
       'En Tree Hut creemos que todos merecen un momento del día para sentirse bien, aunque solo sea en la ducha. Una marca familiar que ofrece productos para el cuidado de la piel y el cuerpo, hechos en EE. UU., que transforman tu rutina de higiene en un ritual de autocuidado.',
-    images: ['src/img/Marcas/TH_168_p62_479x790.jpg'  , 'src/img/Marcas/TH_123_p55_1000x1400.jpg' , 'src/img/Marcas/TH_111_p52_1716x1716.jpg', 'src/img/Marcas/TH_025_p10_2201x2476.jpg'],
-    events: ['src/img/Marcas/TreeHut1.jpg'  , 'src/img/Marcas/Tree Hut copia 21-100.jpg', 'src/img/Marcas/TreeHut3.jpg' , 'src/img/Marcas/TreeHut4.jpg', 'src/img/Marcas/Tree Hut copia 73-100.jpg'],
+    images: ['/img/Marcas/TH_168_p62_479x790.jpg'  , '/img/Marcas/TH_123_p55_1000x1400.jpg' , '/img/Marcas/TH_111_p52_1716x1716.jpg', '/img/Marcas/TH_025_p10_2201x2476.jpg'],
+    events: ['/img/Marcas/TreeHut1.jpg'  , '/img/Marcas/Tree Hut copia 21-100.jpg', '/img/Marcas/TreeHut3.jpg' , '/img/Marcas/TreeHut4.jpg', '/img/Marcas/Tree Hut copia 73-100.jpg'],
     tint: '#fde7d2',
   },
   {
     id: 'nevada',
     name: 'Nevada',
-    logo: 'src/img/Logos/NEVADA.svg',
+    logo: '/img/Logos/NEVADA.svg',
     category: 'Cuidado personal',
     description:
       'NEVADA® es una marca con gran variedad de productos de cuidado personal, que le permitirán a tu negocio ofrecer variedad de productos para todos los gustos.',
-    images: ['src/img/Marcas/Nevada1.jpg', 'src/img/Marcas/Nevada2.jpg' , 'src/img/Marcas/Nevada3.jpg'],
+    images: ['/img/Marcas/Nevada1.jpg', '/img/Marcas/Nevada2.jpg' , '/img/Marcas/Nevada3.jpg'],
     tint: '#fbe3e8',
   },
   {
     id: 'skala',
     name: 'Skala',
-    logo: 'src/img/Logos/SKALA.svg',
+    logo: '/img/Logos/SKALA.svg',
     category: 'Cuidado del cabello',
     description:
       'SKALA® es una marca para cuidar el cabello. La belleza vive y resiste en el amor, en el cuidado, en la naturaleza y en los pequeños detalles. Democratizar lo que es bello fue su mayor desafío; hoy es su diferencial y uno de sus mayores legados.',
-    images: ['src/img/Marcas/Skala1.png', 'src/img/Marcas/Skala2.png', 'src/img/Marcas/Skala4.png' ],
+    images: ['/img/Marcas/Skala1.png', '/img/Marcas/Skala2.png', '/img/Marcas/Skala4.png' ],
     tint: '#f7e9f1',
   },
   {
     id: 'maxell',
     name: 'Maxell',
-    logo: 'src/img/Logos/MAXELL.svg',
+    logo: '/img/Logos/MAXELL.svg',
     category: 'Tecnología',
     description:
       'Maxell es una compañía japonesa fabricante de baterías desde 1962, que siempre ha buscado la mayor calidad en sus productos, la innovación y que sus productos sean más eficientes y amigables con el medio ambiente.',
-    images: ['src/img/Marcas/Maxell.png', 'src/img/Marcas/Maxell2.png', 'src/img/Marcas/Maxell3.png'],
-    events: ['src/img/eventoM.JPG', 'src/img/11IMPOHOGAR_MEGACON.png', 'src/img/EventoM3.JPG', 'src/img/Evento4M.JPG', 'src/img/0K2A3120.JPG'],
+    images: ['/img/Marcas/Maxell.png', '/img/Marcas/Maxell2.png', '/img/Marcas/Maxell3.png'],
+    events: ['/img/eventoM.JPG', '/img/11IMPOHOGAR_MEGACON.png', '/img/EventoM3.JPG', '/img/Evento4M.JPG', '/img/0K2A3120.JPG'],
     tint: '#f3e6e6',
   },
   {
@@ -263,27 +263,27 @@ export const BRANDS: Brand[] = [
     category: 'Tecnología',
     description:
       'Argom Tech es una marca de tecnología con presencia en más de 40 países, que ofrece constante innovación en sus productos al mejor precio.',
-    images: ['src/img/Marcas/ARGOM.png', 'src/img/Marcas/ARGOM2.png' , 'src/img/Marcas/ARGOM3.png'],
+    images: ['/img/Marcas/ARGOM.png', '/img/Marcas/ARGOM2.png' , '/img/Marcas/ARGOM3.png'],
     tint: '#ece4f3',
   },
     {
     id: 'kiero',
     name: 'Kieró',
-    logo: 'src/img/Logos/kieró.svg',
+    logo: '/img/Logos/kieró.svg',
     category: 'Cuidado de la piel',
     description:
       'Kieró es una marca de cuidado de la piel con productos pensados para una rutina sencilla y efectiva: hidratación, protección y una piel con brillo natural todos los días.',
-    images: ['src/img/Marcas/Kiero.jpg', 'src/img/Marcas/Kiero2.jpg', 'src/img/Marcas/Kiero3.jpg'],
+    images: ['/img/Marcas/Kiero.jpg', '/img/Marcas/Kiero2.jpg', '/img/Marcas/Kiero3.jpg'],
     tint: '#eef3f8',
   },
   {
     id: 'eqqualberry',
     name: 'EQQUALBERRY',
-    logo: 'src/img/Logos/EQQUALBERRY.svg',
+    logo: '/img/Logos/EQQUALBERRY.svg',
     category: 'Cuidado de la piel',
     description:
       'EQQUALBERRY es una marca coreana de cuidado de la piel, vegana y libre de crueldad animal, inspirada en el poder de las frutas para lograr una piel sana, hidratada y luminosa.',
-    images: ['src/img/Marcas/eqqual.jpg', 'src/img/Marcas/eqqual2.jpg', 'src/img/Marcas/eqqual3.jpg'],
+    images: ['/img/Marcas/eqqual.jpg', '/img/Marcas/eqqual2.jpg', '/img/Marcas/eqqual3.jpg'],
     tint: '#f6e4ec',
   },
 ]

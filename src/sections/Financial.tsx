@@ -30,7 +30,7 @@ export function Financial() {
             subtitle="Entidades que respaldan nuestra operación y el crecimiento de nuestros socios."
           />
           <motion.img
-            src="src/img/aliados.jpg"
+            src="/img/aliados.jpg"
             alt="Apretón de manos entre socios"
             loading="lazy"
             className="mt-10 hidden h-48 w-full rounded-[2rem] object-cover lg:block"

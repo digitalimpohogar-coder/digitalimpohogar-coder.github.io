@@ -69,7 +69,7 @@ export const STORES: Store[] = [
   {
     id: 'ekono',
     name: 'Ekono',
-    image: 'src/img/tienda-ekono.webp',
+    image: '/img/tienda-ekono.webp',
     locations: [
       atProvince('san-jose', 16),
       atProvince('alajuela', 8),
@@ -83,7 +83,7 @@ export const STORES: Store[] = [
   {
     id: 'mundo-magico',
     name: 'Mundo Mágico',
-    image: 'src/img/tienda-mundo-magico.webp',
+    image: '/img/tienda-mundo-magico.webp',
     locations: [
       atProvince('san-jose', 7),
       atProvince('alajuela', 7),
@@ -97,7 +97,7 @@ export const STORES: Store[] = [
   {
     id: 'el-rey',
     name: 'El Rey',
-    image: 'src/img/tienda-el-rey.webp',
+    image: '/img/tienda-el-rey.webp',
     locations: [
       atProvince('alajuela', 6),
       atProvince('san-jose', 4),
@@ -111,7 +111,7 @@ export const STORES: Store[] = [
   {
     id: 'perfumania',
     name: 'Perfumania',
-    image: 'src/img/tienda-perfumania.webp',
+    image: '/img/tienda-perfumania.webp',
     locations: [
       atProvince('san-jose', 7),
       atProvince('alajuela', 3),
@@ -126,7 +126,7 @@ export const STORES: Store[] = [
   {
     id: 'decavisa',
     name: 'Decavisa',
-    image: 'src/img/tienda-decavisa.webp',
+    image: '/img/tienda-decavisa.webp',
     locations: [
       atProvince('guanacaste', 4),
       atProvince('san-jose', 3),
@@ -138,7 +138,7 @@ export const STORES: Store[] = [
   {
     id: 'aliss',
     name: 'Aliss',
-    image: 'src/img/tienda-aliss.webp',
+    image: '/img/tienda-aliss.webp',
     locations: [
       at('Curridabat', 'san-jose', 9.912, -84.035),
       at('Real Cariari', 'heredia', 9.976, -84.156),
@@ -157,7 +157,7 @@ export const STORES: Store[] = [
   {
     id: 'universal',
     name: 'Universal',
-    image: 'src/img/tienda-universal.webp',
+    image: '/img/tienda-universal.webp',
     locations: [
       CITY_MALL(),
       at('Liberia', 'guanacaste', 10.6346, -85.4377),
@@ -175,7 +175,7 @@ export const STORES: Store[] = [
   {
     id: 'punto-favorito',
     name: 'Punto Favorito',
-    image: 'src/img/tienda-punto-favorito.webp',
+    image: '/img/tienda-punto-favorito.webp',
     locations: [
       atProvince('san-jose', 6),
       at('Desamparados', 'san-jose', 9.899, -84.063),
@@ -187,7 +187,7 @@ export const STORES: Store[] = [
   {
     id: 'moi',
     name: 'MOI',
-    image: 'src/img/tienda-moi.webp',
+    image: '/img/tienda-moi.webp',
     locations: [
       atProvince('san-jose', 5),
       atProvince('alajuela', 1),
@@ -198,7 +198,7 @@ export const STORES: Store[] = [
   {
     id: 'siman',
     name: 'Siman',
-    image: 'src/img/tienda-siman.webp',
+    image: '/img/tienda-siman.webp',
     locations: [
       MULTIPLAZA_ESTE('Multiplaza del Este, Curridabat'),
       CITY_MALL('Alajuela City Mall'),
@@ -208,7 +208,7 @@ export const STORES: Store[] = [
   {
     id: 'otros',
     name: 'Shoppers, Chayfer y Jerusalem',
-    image: 'src/img/tienda-shoppers.webp',
+    image: '/img/tienda-shoppers.webp',
     locations: [
       at('Shoppers · Zapote', 'san-jose', 9.921, -84.059),
       at('Jerusalem · San José', 'san-jose', 9.9333, -84.0833),

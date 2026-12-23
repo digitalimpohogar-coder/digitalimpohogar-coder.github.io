@@ -43,7 +43,7 @@ export function About() {
         <Reveal x={40} y={0} className="relative mx-auto w-full max-w-xl">
           <div className="overflow-hidden mx-auto w-fit rounded-[2.5rem] shadow-2xl shadow-azul/20">
             <img
-              src="/src/img/imgNosotros.JPG"
+              src="/img/imgNosotros.JPG"
               alt="Colaboradora organizando perfumes en tienda"
               className=" mx-auto block h-auto max-h-[75vh] w-auto max-w-full transition-transform duration-700 hover:scale-105"
             />

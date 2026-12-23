@@ -22,7 +22,7 @@ export function Strengths() {
           className="relative hidden overflow-hidden transition-[border-radius] duration-500 hover:rounded-[3rem] lg:block"
         >
           <img
-            src="/src/img/imgFortalezas.jpg"
+            src="/img/imgFortalezas.jpg"
             alt="Diseñador trabajando en una tableta gráfica"
             className="absolute inset-0 size-full object-cover"
           />
@@ -84,7 +84,7 @@ export function Strengths() {
         </div>
         <div className="relative hidden lg:block">
           <img
-            src="/src/img/imgFortalezas2.jpg"
+            src="/img/imgFortalezas2.jpg"
             alt="Colaboradora de ImpoHogar en su estación de trabajo"
             className="absolute inset-0 size-full object-cover"
           />

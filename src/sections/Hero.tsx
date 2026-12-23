@@ -107,7 +107,7 @@ export function Hero() {
             transition={{ duration: 1, delay: 0.2, ease }}
           >
             <img
-              src="/src/img/img1.JPG"
+              src="/img/img1.JPG"
               alt="Colaboradoras de ImpoHogar con productos Skala"
               className="size-full object-cover"
             />
@@ -120,7 +120,7 @@ export function Hero() {
             transition={{ duration: 0.9, delay: 0.6, ease }}
           >
             <img
-              src="/src/img/imgBodega.jpg"
+              src="/img/imgBodega.jpg"
               alt="Equipo cargando mercadería para distribución"
               className="aspect-square w-full object-cover"
             />

@@ -78,7 +78,7 @@ function Intro() {
         </Reveal>
         <Reveal x={40} y={0} className="relative lg:h-[520px]">
           <img
-            src="src/img/puntos-intro.webp"
+            src="/img/puntos-intro.webp"
             alt="Colaboradora mostrando un perfume Tous"
             className="h-full max-h-[520px] w-full rounded-[2.5rem] object-cover lg:rounded-none"
           />
@@ -137,7 +137,7 @@ function FormatShare() {
         <Reveal x={40} y={0} className="mx-auto w-full max-w-sm">
           {/* Al pasar el cursor la foto se agranda */}
           <motion.img
-            src="src/img/image.png"
+            src="/img/image.png"
             alt="Colaboradora mostrando un perfume Orientica"
             className="w-full rounded-[3rem] rounded-tl-[8rem] object-cover shadow-xl shadow-azul/10"
             whileHover={{ scale: 1.1, boxShadow: '0 30px 60px -15px rgb(26 68 136 / 0.45)' }}

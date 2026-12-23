@@ -13,7 +13,7 @@ export function Perfumery() {
       {/* Banner: la foto hace un acercamiento lento y el título sube letra por letra */}
       <div className="relative h-[50vh] min-h-80 overflow-hidden bg-negro">
         <motion.img
-          src="src/img/perfumes-horizontal-16x9.png"
+          src="/img/perfumes-horizontal-16x9.png"
           alt="Campaña de perfume Good Girl de Carolina Herrera"
           className="absolute inset-0 size-full object-cover"
           initial={{ scale: 1.25, opacity: 0 }}
@@ -68,7 +68,7 @@ export function Perfumery() {
           >
             <div className="overflow-hidden rounded-[3rem] rounded-tl-[8rem] shadow-2xl shadow-azul/20">
               <img
-                src="src/img/IMG_3187.JPG"
+                src="/img/IMG_3187.JPG"
                 alt="Modelo aplicando perfume"
                 className="aspect-[4/5] max-h-[52vh] w-full object-cover transition-transform duration-700 hover:scale-105"
               />

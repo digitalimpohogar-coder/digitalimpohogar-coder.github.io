@@ -18,9 +18,9 @@ export function CostaRica() {
     <>
       <div id="costa-rica" ref={ref} className="relative h-[50vh] min-h-80 overflow-hidden bg-azul">
         <motion.img
-          src="src/img/cr.avif"
+          src="/img/cr.avif"
           onError={(e) => {
-            e.currentTarget.src = 'src/img/cr.avif'
+            e.currentTarget.src = '/img/cr.avif'
           }}
           alt="Playa de Costa Rica"
           style={{ y }}

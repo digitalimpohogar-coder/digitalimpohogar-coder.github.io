@@ -27,7 +27,7 @@ export function StorePanel({ store, hovered, onHover }: StorePanelProps) {
       >
         <div className="relative h-44 shrink-0 overflow-hidden">
           <img
-            src={store?.image ?? 'src/img/0K2A3390.JPG'}
+            src={store?.image ?? '/img/0K2A3390.JPG'}
             alt={store ? `Tienda ${store.name}` : 'Punto de venta con productos ImpoHogar'}
             className="size-full object-cover"
           />
