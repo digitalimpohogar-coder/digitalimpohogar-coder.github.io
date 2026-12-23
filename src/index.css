@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;900&display=swap');
+@import 'tailwindcss';
+
+/* ─── Libro de marca Grupo ImpoHogar ───────────────────────────── */
+@theme {
+  --font-sans: 'Montserrat', system-ui, sans-serif;
+
+  /* Primarios */
+  --color-celeste: #0c98d5;
+  --color-azul: #1a4488;
+  --color-negro: #0f0f0e;
+  --color-blanco: #ffffff;
+
+  /* Secundarios: solo para resaltar */
+  --color-naranja: #ff8a65;
+  --color-amarillo: #ffb74d;
+
+  /* Fondos */
+  --color-gris: #cad5df;
+  --color-gris-blanco: #f3f5f8;
+
+  --animate-marquee: marquee 45s linear infinite;
+  --animate-float: float 7s ease-in-out infinite;
+
+  @keyframes marquee {
+    to {
+      transform: translateX(-50%);
+    }
+  }
+  @keyframes float {
+    50% {
+      transform: translateY(-14px);
+    }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    @apply bg-gris-blanco font-sans text-negro antialiased;
+  }
+
+  /* Títulos: Montserrat Black · Subtítulos: Light · Texto: Regular */
+  h1,
+  h2,
+  h3 {
+    @apply font-black tracking-tight;
+  }
+}
+
+@layer utilities {
+  /* Degradado gris → gris blanco del libro de marca */
+  .bg-brand {
+    background-image: linear-gradient(165deg, var(--color-gris) 0%, var(--color-gris-blanco) 60%);
+  }
+
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
